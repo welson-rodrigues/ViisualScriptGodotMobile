@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dncdtd1wv7elv"]
+
+[ext_resource type="Script" uid="uid://s2g34384jsob" path="res://cenas/jogo.torch" id="1_32vai"]
+[ext_resource type="Texture2D" uid="uid://8yfmvvufhg2a" path="res://icon.svg" id="1_k46e6"]
+
+[node name="jogo" type="Node2D" unique_id=1262925526]
+script = ExtResource("1_32vai")
+
+[node name="player" type="Sprite2D" parent="." unique_id=2030055458]
+position = Vector2(609, 316)
+texture = ExtResource("1_k46e6")
+
+[node name="botoes" type="CanvasLayer" parent="." unique_id=557096138]
+
+[node name="left" type="TouchScreenButton" parent="botoes" unique_id=1617290189]
+position = Vector2(11, 414)
+texture_normal = ExtResource("1_k46e6")
+action = "ui_left"
+
+[node name="right" type="TouchScreenButton" parent="botoes" unique_id=54673692]
+position = Vector2(293, 416)
+texture_normal = ExtResource("1_k46e6")
+action = "ui_right"
+
+[node name="down" type="TouchScreenButton" parent="botoes" unique_id=1080735693]
+position = Vector2(164, 288)
+texture_normal = ExtResource("1_k46e6")
+action = "ui_down"
+
+[node name="up" type="TouchScreenButton" parent="botoes" unique_id=141943300]
+position = Vector2(158, 501)
+texture_normal = ExtResource("1_k46e6")
+action = "ui_up"
