@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ba62vtcn8yngt"]
+
+[ext_resource type="Script" uid="uid://bc6rgnvorpdiw" path="res://menu.torch" id="1_lti8b"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_lti8b"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
+font_size = 140
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(4, 0)
+
+[node name="menu" type="Control" unique_id=1846444025]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="botoes" type="VBoxContainer" parent="." unique_id=1708205677]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.0
+offset_top = -352.0
+offset_right = 121.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="fundo" type="Sprite2D" parent="botoes" unique_id=841268419]
+position = Vector2(151, 20)
+scale = Vector2(2.8043795, -2.0330708)
+texture = SubResource("NoiseTexture2D_lti8b")
+
+[node name="play" type="Button" parent="botoes" unique_id=1804744909]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "PLAY"
+
+[node name="quit" type="Button" parent="botoes" unique_id=1394583749]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "QUIT"
+
+[node name="Label" type="Label" parent="." unique_id=1888360283]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -288.0
+offset_top = 40.0
+offset_right = 274.0
+offset_bottom = 177.0
+grow_horizontal = 2
+text = "TELA LINDA"
+label_settings = SubResource("LabelSettings_vsb4k")
+
+[connection signal="pressed" from="botoes/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="botoes/quit" to="." method="_on_quit_pressed"]

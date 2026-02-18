@@ -10,14 +10,16 @@ config_version=5
 
 [application]
 
-config/name="orchestrator"
-run/main_scene="uid://bmky1u0tb0pvk"
+config/name="Visual Script"
+run/main_scene="uid://ba62vtcn8yngt"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
-[input_devices]
+[display]
 
-pointing/emulate_touch_from_mouse=true
+window/size/mode=4
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [physics]
 
@@ -25,5 +27,6 @@ pointing/emulate_touch_from_mouse=true
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"

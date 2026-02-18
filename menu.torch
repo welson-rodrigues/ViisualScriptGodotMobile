@@ -1,0 +1,219 @@
+[orchestration type="OScript" load_steps=12 format=3 uid="uid://bc6rgnvorpdiw"]
+
+[obj type="OScriptFunction" id="OScriptFunction_ouk20"]
+guid = "D43E23D0-0F4C-4C48-95CB-E08B48AB7A22"
+method = {
+"name": &"_on_play_pressed"
+}
+id = 0
+
+[obj type="OScriptFunction" id="OScriptFunction_lti8b"]
+guid = "6A69983C-44CA-4AF5-9484-FA1FBE847135"
+method = {
+"name": &"_on_quit_pressed"
+}
+id = 4
+
+[obj type="OScriptGraph" id="OScriptGraph_vsb4k"]
+graph_name = &"EventGraph"
+offset = Vector2(217.8567657470703, -268.5842590332031)
+zoom = 0.8712236285209656
+flags = 8
+nodes = Array[int]([0, 1, 2, 3, 4, 5, 6, 7])
+functions = Array[int]([0, 4])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_mae5d"]
+function_id = "D43E23D0-0F4C-4C48-95CB-E08B48AB7A22"
+id = 0
+position = Vector2(-340, -60)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneTree" id="OScriptNodeSceneTree_lti8b"]
+id = 1
+position = Vector2(-100, 160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"scene_tree",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "SceneTree",
+"dv": null
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_ouk20"]
+function_name = &"change_scene_to_packed"
+target_class_name = "SceneTree"
+target_type = 24
+flags = 520
+method = {
+"name": &"change_scene_to_packed",
+"return": {
+"type": 2,
+"class_name": &"Error",
+"usage": 65542
+},
+"args": [{
+"name": &"packed_scene",
+"type": 24,
+"class_name": &"PackedScene",
+"hint": 17,
+"hint_string": "PackedScene"
+}]
+}
+chain = false
+id = 2
+position = Vector2(340, 120)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "SceneTree",
+"target_class": "SceneTree",
+"dv": null
+}, {
+"pin_name": &"packed_scene",
+"type": 24,
+"flags": 2,
+"target_class": "PackedScene",
+"dv": null,
+"hint": 17,
+"hint_string": "PackedScene"
+}, {
+"pin_name": &"return_value",
+"type": 2,
+"dir": 1,
+"flags": 33554434,
+"label": "Error",
+"target_class": "Error",
+"usage": 65542
+}])
+
+[obj type="OScriptNodePreload" id="OScriptNodePreload_mae5d"]
+path = "res://cenas/jogo.tscn"
+id = 3
+position = Vector2(-240, 340)
+pin_data = Array[Dictionary]([{
+"pin_name": &"path",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"label": "res://cenas/jogo.tscn",
+"target_class": "PackedScene",
+"dv": "",
+"gdv": ""
+}])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_ouk20"]
+function_id = "6A69983C-44CA-4AF5-9484-FA1FBE847135"
+id = 4
+position = Vector2(820, -40)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneTree" id="OScriptNodeSceneTree_ouk20"]
+id = 5
+position = Vector2(900, 240)
+pin_data = Array[Dictionary]([{
+"pin_name": &"scene_tree",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "SceneTree",
+"dv": null
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_mae5d"]
+function_name = &"quit"
+target_class_name = "SceneTree"
+target_type = 24
+flags = 520
+method = {
+"name": &"quit",
+"default_args": [0],
+"args": [{
+"name": &"exit_code",
+"type": 2
+}]
+}
+chain = false
+id = 6
+position = Vector2(1780, 160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "SceneTree",
+"target_class": "SceneTree",
+"dv": null
+}, {
+"pin_name": &"exit_code",
+"type": 2,
+"flags": 2,
+"dv": 0
+}])
+
+[obj type="OScriptNodePrintString" id="OScriptNodePrintString_lti8b"]
+id = 7
+position = Vector2(1280, -140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Text",
+"type": 4,
+"flags": 2,
+"dv": "DEIXA O LIKE"
+}, {
+"pin_name": &"PrintToScreen",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"PrintToLog",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"TextColor",
+"type": 20,
+"flags": 2,
+"dv": Color(1, 1, 1, 1)
+}, {
+"pin_name": &"Duration",
+"type": 3,
+"flags": 2,
+"dv": 2,
+"gdv": 0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[resource]
+base_type = &"Control"
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_ouk20"), SubResource("OScriptFunction_lti8b")])
+connections = Array[int]([0, 0, 2, 0, 7, 0, 6, 0, 4, 0, 7, 0, 1, 0, 2, 1, 5, 0, 6, 1, 3, 0, 2, 2])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeEvent_mae5d"), SubResource("OScriptNodeSceneTree_lti8b"), SubResource("OScriptNodeCallMemberFunction_ouk20"), SubResource("OScriptNodePreload_mae5d"), SubResource("OScriptNodeEvent_ouk20"), SubResource("OScriptNodeSceneTree_ouk20"), SubResource("OScriptNodeCallMemberFunction_mae5d"), SubResource("OScriptNodePrintString_lti8b")])
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_vsb4k")])
